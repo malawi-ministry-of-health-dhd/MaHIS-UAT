@@ -1,0 +1,1 @@
+import o from"./Disposition-DDwXG9wd.js";import{H as t,f as i,o as e}from"../index-Dyh-gtRx.js";const c=t({__name:"Disposition",setup(s){return(n,p)=>(e(),i(o,{"completion-route":"/ipd/disposition-list"}))}});export{c as default};
