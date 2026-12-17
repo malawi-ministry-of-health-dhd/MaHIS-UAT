@@ -1,1 +1,0 @@
-import{R as o}from"./Registration-BSOXwXEk.js";import{O as e,o as r,i as t}from"../index-CoXu-ip1.js";const _=e({__name:"personalInformationModal",setup(a){return(n,s)=>(r(),t(o,{editMode:!0}))}});export{_};
