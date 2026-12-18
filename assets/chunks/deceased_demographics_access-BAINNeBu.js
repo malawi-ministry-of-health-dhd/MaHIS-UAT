@@ -1,0 +1,1 @@
+import{g as a}from"./dead_patient-DOLXJDiE.js";import{a7 as t}from"../index-C7hABkwj.js";const i="Only a Superuser can update a deceased patient's demographics.";function n(e){return!a(e).isDeceased||t()}export{i as DECEASED_DEMOGRAPHICS_MESSAGE,n as canEditPatientDemographics};
